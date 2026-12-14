@@ -15,8 +15,8 @@
   "dependencies": {
     "@esta/core": "workspace:*",
     "@esta/db": "workspace:*",
-    "@supabase/supabase-js": "^2.118.0",
-    "fflate": "^0.8.3",
+    "@supabase/supabase-js": "^2.120.0",
+    "fflate": "^0.8.4",
     "zod": "^4.6.6"
   }
 }
